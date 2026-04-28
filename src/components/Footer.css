@@ -1,0 +1,10 @@
+footer {
+  background: #0f1f17;
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+  padding: 24px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+footer span { color: #f59e0b; }
